@@ -1,0 +1,7 @@
+{
+  "n_factors": 50,
+  "n_epochs": 10,
+  "lr_all": 0.005,
+  "reg_all": 0.02,
+  "val_mae": 0.6558
+}

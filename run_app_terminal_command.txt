@@ -1,0 +1,4 @@
+
+cd "/Users/riddh1/Desktop/2025/BTS/Data Driven Business/ddb-04-recsys-assignment"
+
+conda activate my_ds_env && pip install rapidfuzz && streamlit run app.py

@@ -1,0 +1,23 @@
+# Large data files
+ratings.csv
+to_read.csv
+books.csv
+book_tags.csv
+tags.csv
+
+# Large model files
+svdpp_model.pkl
+surprise_trainset.pkl
+
+# Keep these smaller artifacts
+# tfidf_vectorizer.pkl
+# tfidf_matrix.npz
+# book_tag_strings.csv
+# svdpp_best_params.json
+# ensemble_best_weights.json
+
+# Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
